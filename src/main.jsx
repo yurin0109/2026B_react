@@ -33,6 +33,14 @@ const create = createRoot( root );
 // create.render(<BrowserRouter><App/></BrowserRouter>)
 
 // day14
-import { BrowserRouter } from "react-router-dom";
-import ChatRoom from "./example/day14/ChatRoom";
-create.render(<ChatRoom/>)
+// import { BrowserRouter } from "react-router-dom";
+// import ChatRoom from "./example/day14/ChatRoom";
+// create.render(<ChatRoom/>)
+
+
+// day15
+// import ChatBot from "./example/day15/ChatBot";
+// create.render(<ChatBot/>)
+
+import WildlifeDetector from "./example/wildlife/WildlifeDetector.jsx";
+create.render(<WildlifeDetector />);
